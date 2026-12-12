@@ -1,0 +1,8 @@
+Package status
+- Source result archive inspected and reorganised.
+- Differential-expression and enrichment output tables retained.
+- Enrichment identifier repair reflected in recognised-gene counts and intersection exports.
+- Curated pathway views generated using the documented transparent filter.
+- Research summary and README revised with explicit limitations.
+- This packaging step did not rerun the full RNA-seq analysis or independently query g:Profiler.
+- The executed Colab notebook was not included in the uploaded ZIP; add it before claiming complete notebook-based reproducibility.

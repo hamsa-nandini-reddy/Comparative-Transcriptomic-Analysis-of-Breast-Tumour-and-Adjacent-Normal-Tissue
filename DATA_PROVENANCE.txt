@@ -1,0 +1,7 @@
+Dataset: GSE227679
+Source: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE227nnn/GSE227679/suppl/GSE227679_RAW.tar
+Retrieved by notebook at runtime.
+The downloaded per-sample count tables are processed count summaries, not FASTQ reads.
+Analysis design: ~ patient_id + tissue_type; contrast tumour vs normal.
+
+Functional enrichment repair: Ensembl version suffixes were removed only for g:Profiler submissions; intersections were aligned using API-returned genes_metadata/query/ensgs order and mapped back to original versioned IDs. Each exported intersection count was checked against intersection_size.
